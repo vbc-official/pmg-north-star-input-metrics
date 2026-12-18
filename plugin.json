@@ -1,0 +1,17 @@
+{
+  "name": "pmg-north-star-input-metrics",
+  "displayName": "Defining North Star Metrics and Actionable Team Input Levers (Xác định chỉ số North Star và các đòn bẩy đầu vào cho từng đội ngũ)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-north-star-input-metrics",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Defining North Star Metrics and Actionable Team Input Levers | Xác định chỉ số North Star và các đòn bẩy đầu vào cho từng đội ngũ - Xây dựng khung chỉ số North Star (NSM) và cây thước",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-north-star-input-metrics (Xác định chỉ số North Star và các đòn bẩy đầu vào cho từng đội ngũ) to my current task",
+    "Validate inputs and checklist for pmg-north-star-input-metrics"
+  ]
+}
